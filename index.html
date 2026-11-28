@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Endpoint Connect Privacy Policy</h1>
-<p class="effective"><strong>Last updated:</strong> 14 November 2026</p>
+<p class="effective"><strong>Last updated:</strong> 28 November 2026</p>
 
 <h2>1. Scope and contact</h2>
 <p>This Privacy Policy describes how Endpoint Connect (the “App”), an independently developed Android AI client, handles information when you use its features. In this policy, “we”, “us” and “our” refer to Endpoint Connect's developer.</p>
@@ -59,7 +59,7 @@
 <p>Where supported, Android dictation and Voice Chat speech recognition use the device's on-device recognizer; availability depends on installed language resources and device capabilities. When you separately select a supported hosted speech-to-text operation, such as an OpenRouter service, audio submitted for that operation is transmitted to that service.</p>
 <p>Supported Voice Chat controls allow you to mute, pause or exit a session. Capture is stopped according to the App's session controls and lifecycle when muted, paused, exited or backgrounded. Microphone access remains subject to Android permissions and its privacy indicators. Voice Chat is not designed to record secretly in the background.</p>
 <p>Speech transcripts and assistant responses may be retained in the locally stored chat history. Hosted audio is handled transiently within the App for the requested operation; the provider may have separate retention practices.</p>
-<p>For speech output, the App can use Android system text-to-speech, compatible hosted speech synthesis services, or supported offline Kyutai Pocket TTS models. Hosted synthesis sends text to the selected provider. An installed local Kyutai engine synthesizes locally without sending that text to a hosted Kyutai inference service. Android system speech engines may have their own network and privacy behavior.</p>
+<p>For speech output, the App can use Android system text-to-speech, compatible hosted speech synthesis services, or supported offline speech synthesis. Beginning with version 0.1.50 (version code 81), the App uses Gradium's Phonon 31m model with synthetic voices for its bundled offline speech synthesis on compatible devices. Speech is generated locally; neither the text submitted to this engine nor its generated audio is transmitted to Gradium or a hosted inference service for synthesis. Earlier versions may use Kyutai Pocket TTS, which also synthesizes locally. Hosted synthesis sends text to the selected provider. Android system speech engines may have their own network and privacy behavior.</p>
 
 <h3>3.5 Image and video generation</h3>
 <p>When you request image creation, image editing or video generation, supported providers may receive prompts, reference images or other content necessary to produce the requested output. Generated media may be previewed, downloaded, saved locally or exported to a destination you choose. The provider's own retention and processing rules apply.</p>
