@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Endpoint Connect Privacy Policy</h1>
-<p class="effective"><strong>Last updated:</strong> 1 December 2026</p>
+<p class="effective"><strong>Last updated:</strong> 2 December 2026</p>
 
 <h2>1. Scope and contact</h2>
 <p>This Privacy Policy describes how Endpoint Connect (the “App”), an independently developed Android AI client, handles information when you use its features. In this policy, “we”, “us” and “our” refer to Endpoint Connect's developer.</p>
@@ -62,8 +62,9 @@
 <p>Speech transcripts and assistant responses may be retained in the locally stored chat history. Hosted audio is handled transiently within the App for the requested operation; the provider may have separate retention practices.</p>
 <p>For speech output, the App can use Android system text-to-speech, compatible hosted speech synthesis services, or supported offline speech synthesis. Beginning with version 0.1.51 (version code 82), the App uses Gradium's Phonon 31m model with synthetic voices for its bundled offline speech synthesis on compatible devices. Speech is generated locally; neither the text submitted to this engine nor its generated audio is transmitted to Gradium or a hosted inference service for synthesis. Earlier versions may use Kyutai Pocket TTS, which also synthesizes locally. Hosted synthesis sends text to the selected provider. Android system speech engines may have their own network and privacy behavior.</p>
 
-<h3>3.5 Image and video generation</h3>
-<p>When you request image creation, image editing or video generation, supported providers may receive prompts, reference images or other content necessary to produce the requested output. Generated media may be previewed, downloaded, saved locally or exported to a destination you choose. The provider's own retention and processing rules apply.</p>
+<h3>3.5 Historical image and video generation</h3>
+<p>Versions of the App before 0.1.54 (version code 85) supported certain options for image creation, AI photo editing or video generation. When you used those options, the selected provider could receive the prompts, reference images or other content needed for that request. Previously generated media may remain available in your local history, saved files or chosen export destination. The relevant provider’s retention and processing policies continue to apply to information sent to that provider.</p>
+<p>Version 0.1.54 removes built-in image generation, AI photo editing, native OpenRouter video generation and the dedicated Higgsfield video workspace. Ordinary photo attachments and visual analysis remain available. When you send a photo or a document with a request, the file handling described in section 3.3 applies.</p>
 
 <h3>3.6 External images displayed in chat</h3>
 <p>Some AI responses reference external images. Displaying an inline image may automatically contact its host, which can receive the requested image address, your network IP address and applicable HTTP request metadata. The host's privacy practices apply. The App does not intentionally attach your AI provider credentials to these image requests.</p>
