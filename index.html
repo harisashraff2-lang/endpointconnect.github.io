@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Endpoint Connect Privacy Policy</h1>
-<p class="effective"><strong>Last updated:</strong> 2 December 2026</p>
+<p class="effective"><strong>Last updated:</strong> 11 December 2026</p>
 
 <h2>1. Scope and contact</h2>
 <p>This Privacy Policy describes how Endpoint Connect (the “App”), an independently developed Android AI client, handles information when you use its features. In this policy, “we”, “us” and “our” refer to Endpoint Connect's developer.</p>
@@ -111,9 +111,9 @@
 
 <h2>6. Security and network connections</h2>
 <p>The App uses available Android platform protections and secure local storage techniques for sensitive connection information. The security of locally held information also depends on your device, operating system, backups and installed software.</p>
-<p><strong>Transport security in Production v72 / 0.1.41:</strong> Connections to servers outside the phone, including servers on a local network or VPN, require encrypted HTTPS or WSS transport with a trusted certificate. Unencrypted HTTP and WebSocket connections to these external endpoints are blocked. Same-device loopback connections remain supported for compatible local services.</p>
-<p>If you previously configured an HTTP-only LAN, VPN or self-hosted server, you must enable a trusted TLS configuration on the server or place an appropriate HTTPS/WSS reverse proxy in front of it. Some real-time integrations require secure WebSocket upgrade support as well.</p>
-<p><strong>Version note:</strong> The HTTPS/WSS requirement described above is specific to v72 and later versions using this enforcement. Earlier distributed versions may have allowed cleartext connections to some user-configured private-network endpoints. Their risks and behavior are not changed retroactively by the v72 update.</p>
+<p><strong>Transport security:</strong> The App supports encrypted HTTPS and WSS connections with trusted certificates. Beginning with version 0.1.60 (version code 91), supported Hermes connections also use encrypted SSH transport with server identity verification. SSH authentication information is sent to the server you configure. You should verify the server fingerprint before trusting an unfamiliar server.</p>
+<p>Supported self-hosted gateway connections may allow unencrypted HTTP or WebSocket transport where the App provides an explicit opt-in. Such connections do not provide transport encryption and may expose credentials, messages and other transmitted information to parties able to observe or interfere with network traffic. Use encrypted transport whenever possible and restrict any permitted cleartext connections to trusted private networks or appropriately secured VPNs. Same-device loopback connections remain supported for compatible local services.</p>
+<p>Available connection methods and security controls depend on the App version and selected integration. Earlier versions may enforce different transport restrictions.</p>
 <p>No security measure eliminates all risk. You should protect your device, use trusted endpoints, avoid disclosing credentials and review the data practices of connected services.</p>
 
 <h2>7. Local storage, backups and retention</h2>
