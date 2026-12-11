@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Endpoint Connect Privacy Policy</h1>
-<p class="effective"><strong>Last updated:</strong> 11 December 2026</p>
+<p class="effective"><strong>Last updated:</strong> 12 December 2026</p>
 
 <h2>1. Scope and contact</h2>
 <p>This Privacy Policy describes how Endpoint Connect (the “App”), an independently developed Android AI client, handles information when you use its features. In this policy, “we”, “us” and “our” refer to Endpoint Connect's developer.</p>
@@ -44,6 +44,7 @@
 <h3>3.1 Connections and credentials</h3>
 <p>You may enter or authorize provider URLs, API keys, tokens, login details, cookies, model choices and connection settings. The App stores sensitive connection information locally using applicable Android security facilities and protected storage. We do not routinely receive these credentials on a developer-operated server.</p>
 <p>Authentication requests and necessary credentials are sent to the provider or endpoint you configure. External sign-in providers, such as supported account or browser-based sign-in services, process their own authentication information under their own policies.</p>
+<p><strong>Signing in to your own Hermes server over SSH</strong> (beginning with version 0.1.60, version code 91): you can connect with your server's address, a username and, if the server asks for one, a password, or with a key created on your device. The App keeps these, and the identity fingerprint of your server that you confirm, in protected storage on your device. Sign-in details are sent only to that server. To connect, the App runs the Hermes commands needed on your server, which can include starting Hermes, and exchanges your messages, including earlier Hermes chats you open, through the encrypted SSH connection. We do not receive any of it.</p>
 
 <h3>3.2 Chats, Projects and personal context</h3>
 <p>The App handles prompts, chat history, model responses, drafts, Project instructions, Library items, attachments and settings to provide its features and preserve local history. When you send a hosted AI request, relevant messages and enabled context are transmitted to the selected provider or endpoint.</p>
@@ -111,9 +112,9 @@
 
 <h2>6. Security and network connections</h2>
 <p>The App uses available Android platform protections and secure local storage techniques for sensitive connection information. The security of locally held information also depends on your device, operating system, backups and installed software.</p>
-<p><strong>Transport security:</strong> The App supports encrypted HTTPS and WSS connections with trusted certificates. Beginning with version 0.1.60 (version code 91), supported Hermes connections also use encrypted SSH transport with server identity verification. SSH authentication information is sent to the server you configure. You should verify the server fingerprint before trusting an unfamiliar server.</p>
-<p>Supported self-hosted gateway connections may allow unencrypted HTTP or WebSocket transport where the App provides an explicit opt-in. Such connections do not provide transport encryption and may expose credentials, messages and other transmitted information to parties able to observe or interfere with network traffic. Use encrypted transport whenever possible and restrict any permitted cleartext connections to trusted private networks or appropriately secured VPNs. Same-device loopback connections remain supported for compatible local services.</p>
-<p>Available connection methods and security controls depend on the App version and selected integration. Earlier versions may enforce different transport restrictions.</p>
+<p><strong>Encrypted connections:</strong> Connections to hosted services use HTTPS or WSS with a trusted certificate. For a server you run yourself, you can connect using HTTPS or WSS or, for Hermes beginning with version 0.1.60 (version code 91), using SSH. SSH encrypts the connection and checks your server against the identity fingerprint you confirmed when you first connected.</p>
+<p><strong>Optional unencrypted connections:</strong> For a self-hosted server, you can choose to allow HTTP and WS for that server's address. They do not encrypt your sign-in details or content, so use them only on a network that encrypts the whole path to your server. Connections within the phone itself do not leave your device.</p>
+<p><strong>Earlier versions:</strong> Connection rules have differed between versions. Some blocked all unencrypted connections to other devices, and some may have allowed them to private-network servers without asking.</p>
 <p>No security measure eliminates all risk. You should protect your device, use trusted endpoints, avoid disclosing credentials and review the data practices of connected services.</p>
 
 <h2>7. Local storage, backups and retention</h2>
