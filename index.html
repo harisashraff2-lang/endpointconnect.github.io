@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Endpoint Connect Privacy Policy</h1>
-<p class="effective"><strong>Last updated:</strong> 16 December 2026</p>
+<p class="effective"><strong>Last updated:</strong> 18 December 2026</p>
 
 <h2>1. Scope and contact</h2>
 <p>This Privacy Policy describes how Endpoint Connect (the “App”), an independently developed Android AI client, handles information when you use its features. In this policy, “we”, “us” and “our” refer to Endpoint Connect's developer.</p>
@@ -47,7 +47,7 @@
 <p><strong>Signing in to your own Hermes server over SSH</strong> (beginning with version 0.1.60, version code 91): you can connect with your server's address, a username and, if the server asks for one, a password, or with a key created on your device. The App keeps these, and the identity fingerprint of your server that you confirm, in protected storage on your device. Sign-in details are sent only to that server. To connect, the App runs the Hermes commands needed on your server, which can include starting Hermes, and exchanges your messages, including earlier Hermes chats you open, through the encrypted SSH connection. We do not receive any of it.</p>
 
 <h3>3.2 Chats, Projects and personal context</h3>
-<p>The App handles prompts, chat history, model responses, drafts, Project instructions, Library items, attachments and settings to provide its features and preserve local history. When you send a hosted AI request, relevant messages and enabled context are transmitted to the selected provider or endpoint.</p>
+<p>The App handles prompts, chat history, model responses, drafts, Project instructions, Library items, attachments and settings to provide its features and preserve local history. When you send a hosted AI request, relevant messages and enabled context are transmitted to the selected provider or endpoint. Some search services do not allow their results to be stored, so with those services a message keeps only the title and link of each source it cites, not the text of the search result.</p>
 <p>Optional personalization and Personal Context may include a chosen name, occupation, approximate location or other information you enter. If enabled for a hosted request, relevant fields may be transmitted as part of that request. Those fields can be changed or removed locally through supported App controls.</p>
 <p>Providers may process and retain information under their own terms, privacy policies and settings, including policies concerning model training or service improvement.</p>
 
@@ -89,6 +89,12 @@
 <p>At setup the App asks whether you are 18 or older. It keeps that setup is complete, whether Restricted Mode is on, and the basis for adult access. It does not ask for your date of birth.</p>
 <p>The App can ask Google Play for an age range through Google Play's Age Signals service: when you ask to leave Restricted Mode, and, where Google Play says sharing age information is mandatory (such as California from January 2027), each time the App opens. The App uses the range only to decide whether Restricted Mode applies. It keeps whether Google Play last reported an age range below 18 and, if a Google Play signal restores full access, whether that adult age was assessed or checked. It does not keep the range or other identifiers from the response, and does not send them to AI providers.</p>
 
+<h3>3.12 Agent Tasks and Deep Research</h3>
+<p>Agent Tasks (including Deep Research) ask your selected AI provider to research a question on its own for several minutes and to save a report. You start each task and confirm the provider and model it will use. While a task runs, the App may keep working in the background when it is not open. It may search the web through the search service you have configured and may open public web pages itself. When the App opens a web page it contacts that website directly from your device, so the website can see your IP address and the page you requested. The App does not sign in to websites or send cookies, and it does not include your saved profile unless you turn that on for the task. Text from those pages, your objective and the task's working notes are sent to your selected AI provider under the same terms as any other request. The App keeps the finished report, the working notes and a short list of what the task did on your device and, if you started the task from a chat, adds the report to that chat. Some search services do not allow their results to be stored, so with those services the App keeps with the report only links to the pages the task actually opened. Agent Tasks are read-only: they cannot change files, send messages or make purchases. You can stop a task, clear its notes and delete its reports at any time.</p>
+
+<h3>3.13 Scheduled tasks and notifications</h3>
+<p>You can schedule reminders and AI tasks. The App uses Android's background work service to run them at the time you chose. A task that uses AI sends its prompt to your selected provider when it runs. If a task searches the web, it keeps with its result only the title and link of each source, not the text of the search results. The App can show a notification when a task finishes or needs attention. You can turn notifications off in Android settings.</p>
+
 <h2>4. How information is used</h2>
 <ul>
   <li>To authenticate with services you select and send or receive AI requests.</li>
@@ -102,6 +108,10 @@
 <h2>5. External providers, search and tools</h2>
 <h3>5.1 Providers and custom endpoints</h3>
 <p>Depending on your configuration, the App may connect to commercial AI services, OpenRouter, authentication providers, or user-operated services such as Open WebUI, Ollama, LM Studio, LocalAI, vLLM, llama.cpp, Hermes and other compatible endpoints. Their operators independently determine their data-handling practices.</p>
+
+<ul>
+  <li>Public websites that an Agent Task opens at your request, which the App contacts directly from your device.</li>
+</ul>
 
 <h3>5.2 MCP and automatic secondary requests</h3>
 <p>Model Context Protocol (MCP) tools and other integrations can forward tool arguments or relevant content to services other than your primary chat provider. Some operations request approval. If you enable automatic approval or equivalent functionality, model-selected tool calls may transmit information without an individual confirmation for each call. Review connected tool permissions and providers before enabling them.</p>
