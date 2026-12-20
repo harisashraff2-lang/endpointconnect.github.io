@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Endpoint Connect Privacy Policy</h1>
-<p class="effective"><strong>Last updated:</strong> 18 December 2026</p>
+<p class="effective"><strong>Last updated:</strong> 20 December 2026</p>
 
 <h2>1. Scope and contact</h2>
 <p>This Privacy Policy describes how Endpoint Connect (the “App”), an independently developed Android AI client, handles information when you use its features. In this policy, “we”, “us” and “our” refer to Endpoint Connect's developer.</p>
@@ -47,12 +47,12 @@
 <p><strong>Signing in to your own Hermes server over SSH</strong> (beginning with version 0.1.60, version code 91): you can connect with your server's address, a username and, if the server asks for one, a password, or with a key created on your device. The App keeps these, and the identity fingerprint of your server that you confirm, in protected storage on your device. Sign-in details are sent only to that server. To connect, the App runs the Hermes commands needed on your server, which can include starting Hermes, and exchanges your messages, including earlier Hermes chats you open, through the encrypted SSH connection. We do not receive any of it.</p>
 
 <h3>3.2 Chats, Projects and personal context</h3>
-<p>The App handles prompts, chat history, model responses, drafts, Project instructions, Library items, attachments and settings to provide its features and preserve local history. When you send a hosted AI request, relevant messages and enabled context are transmitted to the selected provider or endpoint. Some search services do not allow their results to be stored, so with those services a message keeps only the title and link of each source it cites, not the text of the search result.</p>
+<p>The App handles prompts, chat history, model responses, drafts, Project instructions, Library items, attachments and settings to provide its features and preserve local history. When you send a hosted AI request, relevant messages and enabled context are transmitted to the selected provider or endpoint. Some search services do not allow their results to be stored, so with those services a message keeps only the title and link of each source it cites, not the text of the search result. If you select text in another app and choose Ask Endpoint, the App puts that text in a new draft on your device. It is sent to your selected provider or endpoint only when you send it. If you share a chart or card as an image, the App makes the picture on your device and passes it to the app you choose through Android's share sheet.</p>
 <p>Optional personalization and Personal Context may include a chosen name, occupation, approximate location or other information you enter. If enabled for a hosted request, relevant fields may be transmitted as part of that request. Those fields can be changed or removed locally through supported App controls.</p>
 <p>Providers may process and retain information under their own terms, privacy policies and settings, including policies concerning model training or service improvement.</p>
 
 <h3>3.3 Files, photos, audio and video</h3>
-<p>If you choose to attach, import, capture, generate, edit, export or share content, the App may access selected files, documents, images, microphone recordings and videos to perform the operation. Depending on the feature, selected content may stay on your device or be transmitted to the configured provider or service.</p>
+<p>If you choose to attach, import, capture, generate, edit, export or share content, the App may access selected files, documents, images, microphone recordings and videos to perform the operation. Depending on the feature, selected content may stay on your device or be transmitted to the configured provider or service. Snap and Ask opens your device's camera app; the photo is attached to a new draft and is sent only when you send it.</p>
 <p>If you attach or index a PDF, the app may read embedded text and use on-device text recognition for scanned pages. Local preparation does not send the PDF or extracted text to a document-processing service. When you send a request, the selected provider or endpoint may receive the extracted text, page images or original PDF, depending on the reading mode and provider. If you use a PDF as a Project reference, relevant excerpts may be included in a request.</p>
 <p>Exporting a file to a cloud storage app or another destination you select may give that destination access to the exported content. Camera, microphone and other Android permissions can be managed through your device settings.</p>
 
@@ -94,6 +94,9 @@
 
 <h3>3.13 Scheduled tasks and notifications</h3>
 <p>You can schedule reminders and AI tasks. The App uses Android's background work service to run them at the time you chose. A task that uses AI sends its prompt to your selected provider when it runs. If a task searches the web, it keeps with its result only the title and link of each source, not the text of the search results. The App can show a notification when a task finishes or needs attention. You can turn notifications off in Android settings.</p>
+
+<h3>3.14 Ask My Stuff</h3>
+<p>Ask My Stuff lets you ask a question about your own saved content. You choose which places the App may search: your chats, your Library and your Project reference documents. The search runs on your device when you send the message. The App builds no search index in advance and stores nothing new about what it searched, except that the reply keeps the list of excerpts that were sent so you can review them. Only the few excerpts that best match your question are sent, together with your message, directly to the provider or endpoint you have selected for that chat. That may be a different provider from the one that originally handled a saved chat or file. The excerpts are then subject to that provider's or endpoint's terms and privacy practices. With an on-device model the excerpts stay on your device. A message you send without choosing Ask My Stuff does not search your saved content. Ask My Stuff is not available in Restricted Mode.</p>
 
 <h2>4. How information is used</h2>
 <ul>
