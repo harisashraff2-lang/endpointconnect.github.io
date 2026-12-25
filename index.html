@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Endpoint Connect Privacy Policy</h1>
-<p class="effective"><strong>Last updated:</strong> 23 December 2026</p>
+<p class="effective"><strong>Last updated:</strong> 25 December 2026</p>
 
 <h2>1. Scope and contact</h2>
 <p>This Privacy Policy describes how Endpoint Connect (the “App”), an independently developed Android AI client, handles information when you use its features. In this policy, “we”, “us” and “our” refer to Endpoint Connect's developer.</p>
@@ -68,7 +68,7 @@
 <p>Version 0.1.54 removes built-in image generation, AI photo editing, native OpenRouter video generation and the dedicated Higgsfield video workspace. Ordinary photo attachments and visual analysis remain available. When you send a photo or a document with a request, the file handling described in section 3.3 applies.</p>
 
 <h3>3.6 External images displayed in chat</h3>
-<p>Some AI responses reference external images. Displaying an inline image may automatically contact its host, which can receive the requested image address, your network IP address and applicable HTTP request metadata. The host's privacy practices apply. The App does not intentionally attach your AI provider credentials to these image requests.</p>
+<p>Some AI responses reference external images. Displaying an inline image may automatically contact its host, which can receive the requested image address, your network IP address and applicable HTTP request metadata. The host's privacy practices apply. The App does not intentionally attach your AI provider credentials to these image requests. Pictures the App finds when you ask to see something are described in section 3.17.</p>
 
 <h3>3.7 Optional models and Google components</h3>
 <p>Some on-device features require downloadable models or app components delivered through Google Play. Google may process technical installation, device, delivery and security data for these services under its applicable policies.</p>
@@ -117,6 +117,13 @@
 <p>If you ask in a chat what is on your schedule, the App prepares the answer on your device from your calendar, reminders and tasks and saves it in that chat, so it is sent to your selected provider with later messages in the same chat. This works whenever Calendar access is allowed, even if you leave the calendar out of your daily briefing.</p>
 <p>A finished briefing or answer is saved on your device in your chats and task history. The Daily briefing chat keeps about the latest week and removes older briefings. You can turn the briefing off, delete its chat or withdraw Calendar access in Android settings at any time. Some providers ask you not to send personal information on their free plans, so check your provider's terms before including your calendar. Daily briefings and tasks about your day are not available in Restricted Mode.</p>
 
+<h3>3.17 Pictures you ask to see</h3>
+<p>From version 0.2.1, you can ask in a chat to see something, for example "Show me a red panda". The App then looks for suitable pictures on Wikipedia and Wikimedia Commons, which are operated by the Wikimedia Foundation. It is designed to do this only when your latest message asks to see something, and it decides again for every message.</p>
+<p>The App sends up to two short extra requests to the AI provider you selected. The first is sent when your message may be asking to see something. It contains that message, shortened versions of up to four earlier messages in the chat and the titles of pictures shown with them, so that the AI can decide whether to look and for what. The second contains your message and the pictures found, with their titles and descriptions and, where the AI accepts pictures, small previews, so that the AI can choose the best.</p>
+<p>The App contacts Wikipedia and Wikimedia Commons directly from your device. They receive the words to look for, such as "red panda", the addresses of the pictures loaded, your network IP address, and the App's name, version and support email address. They do not receive your message or your chat, and the App sends them no account details or cookies. The Wikimedia Foundation handles this information under its own privacy policy.</p>
+<p>If you use an AI on your phone, the App looks for pictures only with a model that supports it and only while Web Search is on. Both decisions are then made on your phone, so for the pictures only Wikipedia and Wikimedia Commons are contacted.</p>
+<p>Pictures are shown with their author and licence. Their titles, addresses and credits are saved in that chat, and the titles can be sent to your provider with later messages. The picture files are cached on your device within limits. The App does not look for pictures in Voice Chat, with Hermes or in Restricted Mode.</p>
+
 <h2>4. How information is used</h2>
 <ul>
   <li>To authenticate with services you select and send or receive AI requests.</li>
@@ -133,6 +140,7 @@
 
 <ul>
   <li>Public websites that an Agent Task opens at your request, which the App contacts directly from your device.</li>
+  <li>Wikipedia and Wikimedia Commons, when you ask in a chat to see something, as described in section 3.17.</li>
 </ul>
 
 <h3>5.2 MCP and automatic secondary requests</h3>
